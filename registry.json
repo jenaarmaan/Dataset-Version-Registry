@@ -1,0 +1,58 @@
+{
+    "Customer_Churn_Gold": [
+        {
+            "version": "v1.0.0",
+            "timestamp": "2026-03-15T23:53:31.661360",
+            "num_rows": 10000,
+            "num_features": 25,
+            "target_column": "churn",
+            "hash": "8a3f2b1c",
+            "summary": "Initial baseline dataset",
+            "metrics": {
+                "missing_pct": 2.1,
+                "class_balance": 0.15
+            }
+        },
+        {
+            "version": "v1.1.0",
+            "timestamp": "2026-03-30T23:53:31.661360",
+            "num_rows": 12500,
+            "num_features": 28,
+            "target_column": "churn",
+            "hash": "4f9e7d2a",
+            "summary": "Added social media engagement features",
+            "metrics": {
+                "missing_pct": 1.8,
+                "class_balance": 0.16
+            }
+        },
+        {
+            "version": "v1.2.0",
+            "timestamp": "2026-04-12T23:53:31.661360",
+            "num_rows": 15000,
+            "num_features": 28,
+            "target_column": "churn",
+            "hash": "b2c5d8e1",
+            "summary": "Updated with March 2026 data",
+            "metrics": {
+                "missing_pct": 1.5,
+                "class_balance": 0.18
+            }
+        }
+    ],
+    "Fraud_Detection_Main": [
+        {
+            "version": "v2.4.1",
+            "timestamp": "2026-04-09T23:53:31.661360",
+            "num_rows": 500000,
+            "num_features": 112,
+            "target_column": "is_fraud",
+            "hash": "9d1f3e2b",
+            "summary": "Quarterly fraud pattern refresh",
+            "metrics": {
+                "missing_pct": 0.5,
+                "class_balance": 0.02
+            }
+        }
+    ]
+}
